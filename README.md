@@ -5,6 +5,7 @@ Steam 版《Tangledeep》的游戏内调试菜单（BepInEx 5 插件）。进游
 - 游戏版本：Unity 2020.3.37f1（Mono 64 位）
 - 依赖：BepInEx 5.4.23.6 + HarmonyX（安装包内已附带，无需另装）
 - 界面语言：中文（游戏为英文时自动切换英文）
+- 项目状态：**已停止更新**。最后版本为 1.5.0，功能完整可用；代码按 MIT 许可开放，欢迎自行修改或接手。
 
 ## 功能
 
@@ -95,5 +96,6 @@ Steam 版《Tangledeep》的游戏内调试菜单（BepInEx 5 插件）。进游
 
 ## 致谢与许可
 
+- 本项目代码以 [MIT License](LICENSE) 发布，可自由使用、修改、再分发（保留版权声明即可）。
 - [BepInEx](https://github.com/BepInEx/BepInEx)（LGPL-2.1）、[HarmonyX](https://github.com/BepInEx/HarmonyX)（MIT），安装包内附带其二进制。
-- 本插件自身代码可按需取用；游戏本体与素材版权归 Impact Gameworks 所有，本项目不包含任何游戏原始资源。
+- 游戏本体与素材版权归 Impact Gameworks 所有，本项目不包含任何游戏原始资源。
